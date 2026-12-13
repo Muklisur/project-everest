@@ -1,0 +1,9 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+Chest test state: [false, 2, 1, -1.25999999046326]
+Title, new game, equipment, and assigned snow texture passed.
+All regional cache points, chest rewards, fliers, cliff grapple aiming, and ski jump passed.
+Solid vault, clue and charge, opened passage, secret artifact, and ten enemy animation families passed.
+EVERest release checks passed.

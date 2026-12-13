@@ -1,0 +1,10 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+Descent position: 934.0 speed: 0.0
+Descent position: 832.063293457031 speed: 0.01161613315344
+Descent position: 832.066650390625 speed: 0.07820039987564
+Descent position: 832.065368652344 speed: 0.06666219979525
+Descent position: 832.064086914063 speed: 0.00637932121754
+Descent did not finish. Lowest distance 827.15576171875 position (-21.04082, 238.1582, -832.0659) speed (-0.002926, 0.0, 0.005663)
